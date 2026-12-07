@@ -28,3 +28,6 @@
 [submodule "Segundo/Procesamiento de Imagenes I/TPs"]
 	path = Segundo/Procesamiento de Imagenes I/TPs
 	url = https://github.com/valentinocivetta04/Procesamiento_Imagenes_Grupo8.git
+[submodule "Segundo/Procesamiento del Lenguaje Natural/Proyecto Final CHATBOT/tp-final-PLN-ASISTENTE-VIRTUAL"]
+	path = Segundo/Procesamiento del Lenguaje Natural/Proyecto Final CHATBOT/tp-final-PLN-ASISTENTE-VIRTUAL
+	url = https://github.com/winttita/tp-final-PLN-ASISTENTE-VIRTUAL.git
