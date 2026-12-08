@@ -25,9 +25,12 @@
 [submodule "Segundo/Mineria de datos/TPs"]
 	path = Segundo/Mineria de datos/TPs
 	url = https://github.com/winttita/TP_MD_Frank_Winter.git
-[submodule "Segundo/Procesamiento de Imagenes I/TPs"]
-	path = Segundo/Procesamiento de Imagenes I/TPs
+[submodule "Segundo/Procesamiento de Imagenes I/TPs/TP1_PDI1"]
+	path = Segundo/Procesamiento de Imagenes I/TPs/TP1_PDI1
 	url = https://github.com/valentinocivetta04/Procesamiento_Imagenes_Grupo8.git
 [submodule "Segundo/Procesamiento del Lenguaje Natural/Proyecto Final CHATBOT/tp-final-PLN-ASISTENTE-VIRTUAL"]
 	path = Segundo/Procesamiento del Lenguaje Natural/Proyecto Final CHATBOT/tp-final-PLN-ASISTENTE-VIRTUAL
 	url = https://github.com/winttita/tp-final-PLN-ASISTENTE-VIRTUAL.git
+[submodule "Segundo/Procesamiento de Imagenes I/TPs/TP2_PDI1"]
+	path = Segundo/Procesamiento de Imagenes I/TPs/TP2_PDI1
+	url = https://github.com/winttita/Procesamiento_Imagenes_Grupo8_TP2.git
