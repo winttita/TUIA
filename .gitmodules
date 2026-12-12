@@ -34,3 +34,6 @@
 [submodule "Segundo/Procesamiento de Imagenes I/TPs/TP2_PDI1"]
 	path = Segundo/Procesamiento de Imagenes I/TPs/TP2_PDI1
 	url = https://github.com/winttita/Procesamiento_Imagenes_Grupo8_TP2.git
+[submodule "Segundo/Procesamiento de Imagenes I/TPs/TP3_PDI1"]
+	path = Segundo/Procesamiento de Imagenes I/TPs/TP3_PDI1
+	url = https://github.com/MaxiFrank7/Procesamiento_Imagenes_Grupo8_TP3.git
